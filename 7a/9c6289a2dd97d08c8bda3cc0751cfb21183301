@@ -1,0 +1,28 @@
+src/i18n/countries.js
+  s_f6465a042f5750::t_07da1455b56606 18
+  s_f6465a042f5750::t_c4310790357402 45
+src/i18n/lib.js
+  s_f6465a042f5750::t_f84cb7bf411c94 60
+  s_f6465a042f5750::t_8e30cea4dd2331 21
+  s_f6465a042f5750::t_ecc372789ef651 39
+  s_f6465a042f5750::t_9c2bd6fa372542 230
+src/i18n/lib.test.js
+  s_f6465a042f5750::t_dce1451655cd13 83
+  s_f6465a042f5750::t_c4f3c3091f54bb 98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.13",
+  "base_commit_sha": "7a9c6289a2dd97d08c8bda3cc0751cfb21183301",
+  "prompts": {},
+  "sessions": {
+    "s_f6465a042f5750": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e46143f-f6de-42d0-a30e-de1dbac0d9e4",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Brian Beggs <macdiesel@gmail.com>"
+    }
+  }
+}
